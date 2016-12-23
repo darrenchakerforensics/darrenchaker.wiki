@@ -1,0 +1,1 @@
+[Darren Chker](https://github.com/Darren-Chaker), recites a couple First Amendment cases, in [About Darren Chaker](https://github.com/darrenchakerforensics/darrenchaker/wiki/About-Darren-Chaker) including a recent bloggers rights case, which reversed a court for jailing [Darren Chaker](http://darrenchaker.com/darren-chaker-wins-appeal/) due to a non-criminal blog.
